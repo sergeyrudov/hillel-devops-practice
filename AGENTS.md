@@ -24,3 +24,13 @@
 ## Відомі пастки
 
 <!-- заповнюється по ходу курсу -->
+
+## Git
+
+- HW work happens on branch hw-NN: HW 2 starts from tag lessons/02-start, later HWs start
+  from my main with lessons/NN-start merged in. I never commit directly to main.
+- Changes reach main only through a PR inside my fork, merged with "Create a merge commit".
+- I bring my branch up to date with rebase, not merge; never `git push --force`
+  (only `--force-with-lease`, and only on my own branch).
+- One logical change per commit; subject in imperative mood, 10–72 characters, in English.
+- Context: docs/process-review.md is the review of my team's process that I start from.
